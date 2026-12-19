@@ -52,7 +52,7 @@ git checkout -b feature/new-feature
 
 ### 4. Make Changes
 
-Make your desired changes and improvements to the codebase. Ensure that your changes adhere to the project's coding style and guidelines.
+Make your desired changes and improvements to the codebase. Ensure that your changes adhere to the project's coding style and guidelines. .
 
 ### 5. Commit Your Changes
 
